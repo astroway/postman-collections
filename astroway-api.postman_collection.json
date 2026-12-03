@@ -145062,6 +145062,232 @@
           "protocolProfileBehavior": {
             "disableBodyPruning": true
           }
+        },
+        {
+          "id": "b33ff2e8-11ca-5564-a0b9-c23294453def",
+          "name": "Term dictionary",
+          "request": {
+            "name": "Term dictionary",
+            "description": {
+              "content": "Names of closed sets (signs, planets, aspects, Moon phases, elements, modalities, Chinese signs and solar terms) in every language we write texts in, the same table our horoscopes and reports substitute. Nominative forms only. Pass ?lang= for one language.",
+              "type": "text/plain"
+            },
+            "url": {
+              "path": [
+                "reference",
+                "terms"
+              ],
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "query": [
+                {
+                  "disabled": false,
+                  "key": "lang",
+                  "value": "de",
+                  "description": "One language. Without it every language comes back, keyed by code. An unknown code is a 400 listing the codes we carry."
+                },
+                {
+                  "disabled": false,
+                  "key": "fields",
+                  "value": "planets.name,planets.longitude",
+                  "description": "Comma-separated dotted paths, relative to `data`, to keep in the response. A path is applied to every element of an array, so `planets.name` means the name of each planet. Paths that match nothing come back in `_fields_unmatched`; a list where nothing matches at all is a 400, because an empty object would be a confident wrong answer."
+                },
+                {
+                  "disabled": false,
+                  "key": "precision",
+                  "value": "4",
+                  "description": "Round every non-integer number in the response to this many decimal places. Integers are left alone, because an id is not a measurement. Ecliptic longitudes ship with fourteen decimals by default; 2 is about a tenth of an arcminute."
+                }
+              ],
+              "variable": []
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "GET",
+            "auth": null
+          },
+          "response": [
+            {
+              "id": "430f1aaf-e099-5ceb-8da4-fce3e17d9ff7",
+              "name": "Successful calculation",
+              "originalRequest": {
+                "url": {
+                  "path": [
+                    "reference",
+                    "terms"
+                  ],
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "query": [
+                    {
+                      "key": "lang",
+                      "value": "de"
+                    },
+                    {
+                      "key": "fields",
+                      "value": "planets.name,planets.longitude"
+                    },
+                    {
+                      "key": "precision",
+                      "value": "4"
+                    }
+                  ],
+                  "variable": []
+                },
+                "header": [
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "X-Api-Key",
+                    "value": "<API Key>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "method": "GET",
+                "body": {}
+              },
+              "status": "OK",
+              "code": 200,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"ok\": true,\n  \"data\": {\n    \"lang\": \"de\",\n    \"count\": 215,\n    \"terms\": {\n      \"sign.aries\": \"Widder\",\n      \"planet.moon\": \"Mond\",\n      \"phase.fullMoon\": \"Vollmond\"\n    }\n  }\n}",
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "c7e99e26-0b82-52d5-b219-35d68e53d7ec",
+              "name": "Validation error",
+              "originalRequest": {
+                "url": {
+                  "path": [
+                    "reference",
+                    "terms"
+                  ],
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "query": [
+                    {
+                      "key": "lang",
+                      "value": "de"
+                    },
+                    {
+                      "key": "fields",
+                      "value": "planets.name,planets.longitude"
+                    },
+                    {
+                      "key": "precision",
+                      "value": "4"
+                    }
+                  ],
+                  "variable": []
+                },
+                "header": [
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "X-Api-Key",
+                    "value": "<API Key>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "method": "GET",
+                "body": {}
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"ok\": false,\n  \"error\": {\n    \"code\": \"INVALID_INPUT\",\n    \"message\": \"Validation failed: date: Date must be YYYY-MM-DD\",\n    \"details\": [\n      {\n        \"path\": \"date\",\n        \"message\": \"Date must be YYYY-MM-DD\"\n      }\n    ]\n  }\n}",
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "a6378fe1-f19f-5398-9562-02adef69df0a",
+              "name": "Missing or invalid API key",
+              "originalRequest": {
+                "url": {
+                  "path": [
+                    "reference",
+                    "terms"
+                  ],
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "query": [
+                    {
+                      "key": "lang",
+                      "value": "de"
+                    },
+                    {
+                      "key": "fields",
+                      "value": "planets.name,planets.longitude"
+                    },
+                    {
+                      "key": "precision",
+                      "value": "4"
+                    }
+                  ],
+                  "variable": []
+                },
+                "header": [
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "X-Api-Key",
+                    "value": "<API Key>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "method": "GET",
+                "body": {}
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"ok\": false,\n  \"error\": {\n    \"code\": \"INVALID_API_KEY\",\n    \"message\": \"Invalid API key\"\n  }\n}",
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            }
+          ],
+          "event": [],
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          }
         }
       ],
       "event": []
