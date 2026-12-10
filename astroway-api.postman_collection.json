@@ -76152,7 +76152,7 @@
                   "disabled": false,
                   "key": "ayanamsaId",
                   "value": "1",
-                  "description": "Ayanamsa id; 1 is Lahiri."
+                  "description": "Ayanamsa id, 0-46; 1 is Lahiri."
                 },
                 {
                   "disabled": false,
