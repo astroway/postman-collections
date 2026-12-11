@@ -14,7 +14,7 @@
           "request": {
             "name": "Natal Chart",
             "description": {
-              "content": "Calculate a full natal chart: planets, house cusps, aspects, sect, and angular data for a given birth moment. When the birth time is unknown, send timeUnknown: true instead of time and the response carries planets and aspects with houses, angles and sect set to null, plus a timeUnknown block giving the range the Moon covers that day. With ?lang= the response adds localized: planet, sign and aspect names in that language, keyed by the English names.",
+              "content": "Calculate a full natal chart: planets, house cusps, aspects, sect, and angular data for a given birth moment. When the birth time is unknown, send timeUnknown: true instead of time and the response carries planets and aspects with houses, angles and sect set to null, plus a timeUnknown block giving the range the Moon covers that day. With ?lang= the response adds localized: planet, sign and aspect names in that language, keyed by the English names. A body the chart cannot carry at that moment (Chiron before 1200 or after 2999) is left out and named in omittedBodies with the reason.",
               "type": "text/plain"
             },
             "url": {
@@ -594,7 +594,7 @@
           "request": {
             "name": "Ephemeris Range",
             "description": {
-              "content": "Return planet positions for a date range with configurable step (min 0.01 days). Max range: 1 year for sub-day steps, 5 years otherwise. Optionally filter by planetIds.",
+              "content": "Return planet positions for a date range with configurable step (min 0.01 days). Max range: 1 year for sub-day steps, 5 years otherwise. planetIds picks the bodies: each is computed as asked, and a body the API has no ephemeris for, or a date outside its range, answers 400. Without planetIds the default table drops a body it cannot carry over the whole range (Chiron, Pholus, Ceres and Pallas before 1200 and after 2999) and names it in omitted.",
               "type": "text/plain"
             },
             "url": {
@@ -252846,7 +252846,7 @@
           "request": {
             "name": "Moon Phase (public, no key)",
             "description": {
-              "content": "Geocentric moon phase for a date (computed at noon UTC): deterministic, no AI, no birth data. `_footer` watermark. The English `phaseName`, `moonSign` and `sunSign` are the stable identifiers to match on and never change; `phaseKey` is the eight-phase key (new, crescent, firstQuarter, gibbous, full, disseminating, lastQuarter, balsamic). `moonDegree` is the degree inside `moonSign`, `distanceKm` the Earth-Moon distance, and `next` the UTC moments of the next four principal phases after noon UTC of `date`. `tithi` is the Vedic lunar day (1-30, 12 degrees of elongation each, geocentric), `voidOfCourse` the void-of-course spans that touch the UTC day (start, end, the sign the Moon enters). The moonrise-counted lunar day depends on the place and is not given. `meaning` and `keywords` are English; `localized` carries them with the phase and sign names in the requested language (a language whose translation has not arrived yet gets the English text).",
+              "content": "Geocentric moon phase for a date (computed at noon UTC): deterministic, no AI, no birth data. `_footer` watermark. The English `phaseName`, `moonSign` and `sunSign` are the stable identifiers to match on and never change; `phaseKey` is the eight-phase key (new, crescent, firstQuarter, gibbous, full, disseminating, lastQuarter, balsamic). `moonDegree` is the degree inside `moonSign`, `distanceKm` the Earth-Moon distance, and `next` the UTC moments of the next four principal phases after noon UTC of `date`. `tithi` is the Vedic lunar day (1-30, 12 degrees of elongation each, geocentric), `voidOfCourse` the void-of-course spans that touch the UTC day (start, end, the sign the Moon enters); it counts Chiron, so where Chiron is not computed (its ephemeris runs 1199-12-01 to 3000-02-04) it is null and `omittedBodies` names Chiron. The moonrise-counted lunar day depends on the place and is not given. `meaning` and `keywords` are English; `localized` carries them with the phase and sign names in the requested language (a language whose translation has not arrived yet gets the English text).",
               "type": "text/plain"
             },
             "url": {
