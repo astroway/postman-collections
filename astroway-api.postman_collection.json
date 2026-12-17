@@ -313,7 +313,7 @@
           "request": {
             "name": "Planet Positions",
             "description": {
-              "content": "Calculate raw planet longitudes for a given date/time without full chart context (no houses, no aspects).",
+              "content": "Calculate raw planet longitudes for a given date/time without full chart context (no houses, no aspects). A body without data for that date (Chiron before 1200 or after 2999) is left out and named in omittedBodies with the reason.",
               "type": "text/plain"
             },
             "url": {
