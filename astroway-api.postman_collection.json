@@ -11934,7 +11934,7 @@
           "request": {
             "name": "Vedic Wheel: North Indian (SVG)",
             "description": {
-              "content": "North Indian diamond chart layout: 12 fixed positions, signs rotate per ascendant. Standard BPHS rendering.",
+              "content": "North Indian diamond chart layout: 12 fixed positions, signs rotate per ascendant. Standard BPHS rendering. Sidereal (Lahiri) unless `zodiacType` or `ayanamsaId` says otherwise.",
               "type": "text/plain"
             },
             "url": {
@@ -12219,7 +12219,7 @@
           "request": {
             "name": "Vedic Wheel: South Indian (SVG)",
             "description": {
-              "content": "South Indian 4×4 grid layout (Pisces top-left, signs fixed). House numbers placed where lagna sign falls.",
+              "content": "South Indian 4×4 grid layout (Pisces top-left, signs fixed). House numbers placed where lagna sign falls. Sidereal (Lahiri) unless `zodiacType` or `ayanamsaId` says otherwise.",
               "type": "text/plain"
             },
             "url": {
@@ -12504,7 +12504,7 @@
           "request": {
             "name": "Vedic Wheel: East Indian (SVG)",
             "description": {
-              "content": "East Indian (Bengali) layout: square with diagonals + inner rotated square forming 12 sectors.",
+              "content": "East Indian (Bengali) layout: square with diagonals + inner rotated square forming 12 sectors. Sidereal (Lahiri) unless `zodiacType` or `ayanamsaId` says otherwise.",
               "type": "text/plain"
             },
             "url": {
