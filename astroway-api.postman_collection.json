@@ -7661,7 +7661,7 @@
           "request": {
             "name": "Rectification",
             "description": {
-              "content": "Rectify an approximate birth time using a list of life events and transit/direction hits to narrow the birth time window.",
+              "content": "Rank candidate birth times by how many directions and progressions hit the chart angles and planets on the dates of life events. A ranking for an astrologer to work from, not a found birth time: on 24 people with recorded times the top candidate had the right rising sign no more often than chance.",
               "type": "text/plain"
             },
             "url": {
