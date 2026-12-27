@@ -137526,7 +137526,7 @@
             "header": [
               {
                 "disabled": false,
-                "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                 "key": "Accept-Language",
                 "value": "de"
               },
@@ -137631,7 +137631,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -137726,7 +137726,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -137821,7 +137821,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -137925,7 +137925,7 @@
             "header": [
               {
                 "disabled": false,
-                "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                 "key": "Accept-Language",
                 "value": "de"
               },
@@ -138030,7 +138030,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -138125,7 +138125,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -138220,7 +138220,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -138324,7 +138324,7 @@
             "header": [
               {
                 "disabled": false,
-                "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                 "key": "Accept-Language",
                 "value": "de"
               },
@@ -138429,7 +138429,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -138524,7 +138524,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -138619,7 +138619,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -138723,7 +138723,7 @@
             "header": [
               {
                 "disabled": false,
-                "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                 "key": "Accept-Language",
                 "value": "de"
               },
@@ -138828,7 +138828,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -138923,7 +138923,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -139018,7 +139018,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -139122,7 +139122,7 @@
             "header": [
               {
                 "disabled": false,
-                "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                 "key": "Accept-Language",
                 "value": "de"
               },
@@ -139227,7 +139227,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -139322,7 +139322,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -139417,7 +139417,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -139532,7 +139532,7 @@
             "header": [
               {
                 "disabled": false,
-                "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                 "key": "Accept-Language",
                 "value": "de"
               },
@@ -139637,7 +139637,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -139732,7 +139732,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -139827,7 +139827,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -139931,7 +139931,7 @@
             "header": [
               {
                 "disabled": false,
-                "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                 "key": "Accept-Language",
                 "value": "de"
               },
@@ -140036,7 +140036,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -140131,7 +140131,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -140226,7 +140226,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -140330,7 +140330,7 @@
             "header": [
               {
                 "disabled": false,
-                "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                 "key": "Accept-Language",
                 "value": "de"
               },
@@ -140435,7 +140435,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -140530,7 +140530,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -140625,7 +140625,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -140729,7 +140729,7 @@
             "header": [
               {
                 "disabled": false,
-                "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                 "key": "Accept-Language",
                 "value": "de"
               },
@@ -140834,7 +140834,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -140929,7 +140929,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -141024,7 +141024,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -141128,7 +141128,7 @@
             "header": [
               {
                 "disabled": false,
-                "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                 "key": "Accept-Language",
                 "value": "de"
               },
@@ -141233,7 +141233,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -141328,7 +141328,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -141423,7 +141423,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -141527,7 +141527,7 @@
             "header": [
               {
                 "disabled": false,
-                "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                 "key": "Accept-Language",
                 "value": "de"
               },
@@ -141632,7 +141632,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -141727,7 +141727,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
@@ -141822,7 +141822,7 @@
                   },
                   {
                     "disabled": false,
-                    "description": "Target language for response text fields. RFC 7231 q-weighted. Falls back to ?lang= query param, then body.language, then source uk. Unknown codes silently fall through to uk.",
+                    "description": "Target language for response text fields. RFC 7231 q-weighted. `language` or `lang` in the body wins, then ?lang=, then this header, then source uk. The PDF endpoints under /reports/, /mcp/tool-call-stream, /mcp/multi-agent-coordinate and /mcp/agent-debate take it from the body or ?lang= only. Unknown codes silently fall through to uk.",
                     "key": "Accept-Language",
                     "value": "de"
                   },
