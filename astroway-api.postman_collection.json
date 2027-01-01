@@ -5975,7 +5975,7 @@
           "request": {
             "name": "Symbolic Directions",
             "description": {
-              "content": "Calculate symbolic arc directions to natal points for a target date. Key: \"one_degree\" (default), \"naibod\", or \"solar_arc\" (the arc of the progressed Sun).",
+              "content": "Calculate symbolic arc directions to natal points for a target date. Key: \"one_degree\" (default), \"naibod\", \"solar_arc\" or \"lunar_arc\" (the arc of the progressed Sun or Moon), \"planet_arc\" with arcPlanet, or \"custom\" with rate in degrees per year.",
               "type": "text/plain"
             },
             "url": {
