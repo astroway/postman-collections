@@ -5756,7 +5756,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"date\": \"1990-05-15\",\n  \"time\": \"15:30:00\",\n  \"timezone\": \"Europe/Kyiv\",\n  \"latitude\": 50.45,\n  \"longitude\": 30.52,\n  \"key\": 0.9856353,\n  \"maxAge\": 80,\n  \"aspectAngles\": [\n    0,\n    60,\n    90,\n    120,\n    180\n  ]\n}",
+              "raw": "{\n  \"date\": \"1990-05-15\",\n  \"time\": \"15:30:00\",\n  \"timezone\": \"Europe/Kyiv\",\n  \"latitude\": 50.45,\n  \"longitude\": 30.52,\n  \"key\": 0.98564733,\n  \"maxAge\": 80,\n  \"aspectAngles\": [\n    0,\n    60,\n    90,\n    120,\n    180\n  ]\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -5811,7 +5811,7 @@
                 "method": "POST",
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"date\": \"1990-05-15\",\n  \"time\": \"15:30:00\",\n  \"timezone\": \"Europe/Kyiv\",\n  \"latitude\": 50.45,\n  \"longitude\": 30.52,\n  \"key\": 0.9856353,\n  \"maxAge\": 80,\n  \"aspectAngles\": [\n    0,\n    60,\n    90,\n    120,\n    180\n  ]\n}",
+                  "raw": "{\n  \"date\": \"1990-05-15\",\n  \"time\": \"15:30:00\",\n  \"timezone\": \"Europe/Kyiv\",\n  \"latitude\": 50.45,\n  \"longitude\": 30.52,\n  \"key\": 0.98564733,\n  \"maxAge\": 80,\n  \"aspectAngles\": [\n    0,\n    60,\n    90,\n    120,\n    180\n  ]\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -5877,7 +5877,7 @@
                 "method": "POST",
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"date\": \"1990-05-15\",\n  \"time\": \"15:30:00\",\n  \"timezone\": \"Europe/Kyiv\",\n  \"latitude\": 50.45,\n  \"longitude\": 30.52,\n  \"key\": 0.9856353,\n  \"maxAge\": 80,\n  \"aspectAngles\": [\n    0,\n    60,\n    90,\n    120,\n    180\n  ]\n}",
+                  "raw": "{\n  \"date\": \"1990-05-15\",\n  \"time\": \"15:30:00\",\n  \"timezone\": \"Europe/Kyiv\",\n  \"latitude\": 50.45,\n  \"longitude\": 30.52,\n  \"key\": 0.98564733,\n  \"maxAge\": 80,\n  \"aspectAngles\": [\n    0,\n    60,\n    90,\n    120,\n    180\n  ]\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -5943,7 +5943,7 @@
                 "method": "POST",
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"date\": \"1990-05-15\",\n  \"time\": \"15:30:00\",\n  \"timezone\": \"Europe/Kyiv\",\n  \"latitude\": 50.45,\n  \"longitude\": 30.52,\n  \"key\": 0.9856353,\n  \"maxAge\": 80,\n  \"aspectAngles\": [\n    0,\n    60,\n    90,\n    120,\n    180\n  ]\n}",
+                  "raw": "{\n  \"date\": \"1990-05-15\",\n  \"time\": \"15:30:00\",\n  \"timezone\": \"Europe/Kyiv\",\n  \"latitude\": 50.45,\n  \"longitude\": 30.52,\n  \"key\": 0.98564733,\n  \"maxAge\": 80,\n  \"aspectAngles\": [\n    0,\n    60,\n    90,\n    120,\n    180\n  ]\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -60921,7 +60921,7 @@
           "request": {
             "name": "Time zone and UTC offset at a point",
             "description": {
-              "content": "The IANA zone at a point and the UTC offset its clocks kept at that local date and time, from the tz database, never a fixed offset: Kyiv answers +2 in January, +3 in July and +4 on 15 May 1990, when it kept Moscow summer time. `time` defaults to 12:00 and matters on the day clocks change; a skipped hour resolves to the offset from before the change, a repeated one to its first occurrence. `standardOffset` is the smaller of the year's offsets and `isDst` is true when the clock is ahead of it. Before 1970 the tz database is not reliable everywhere: if you know the local clock, send `timezoneOffset` to the chart instead.",
+              "content": "The IANA zone at a point and the UTC offset its clocks kept at that local date and time, from the tz database, never a fixed offset: Kyiv answers +2 in January, +3 in July and +4 on 15 May 1990, when it kept Moscow summer time. `time` defaults to 12:00 and matters on the day clocks change; a skipped hour resolves to the offset from before the change, a repeated one to its first occurrence. `standardOffset` is the smaller of the year's offsets and `isDst` is true when the clock is ahead of it. Regions of Russia whose clocks were apart from their zone (1924-1982) are corrected by the coordinates; `possibleOffsets` appears only when sources do not settle the clock there, and lists every offset they leave open while `utcOffset` is the one nearest to the zone. Before 1970 the tz database is not reliable everywhere: if you know the local clock, send `timezoneOffset` to the chart instead.",
               "type": "text/plain"
             },
             "url": {
@@ -144601,6 +144601,254 @@
                     "{{baseUrl}}"
                   ],
                   "query": [
+                    {
+                      "key": "fields",
+                      "value": "planets.name,planets.longitude"
+                    },
+                    {
+                      "key": "precision",
+                      "value": "4"
+                    }
+                  ],
+                  "variable": []
+                },
+                "header": [
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "X-Api-Key",
+                    "value": "<API Key>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "method": "GET",
+                "body": {}
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"ok\": false,\n  \"error\": {\n    \"code\": \"INVALID_API_KEY\",\n    \"message\": \"Invalid API key\"\n  }\n}",
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            }
+          ],
+          "event": [],
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          }
+        },
+        {
+          "id": "d5e620f3-5eb7-57fa-8839-32fba9ffa3c1",
+          "name": "Asteroid search",
+          "request": {
+            "name": "Asteroid search",
+            "description": {
+              "content": "Finds a named asteroid by name or number and returns the id to send in asteroidIds or planetIds, with the dates it is computed for. Pass ?q=.",
+              "type": "text/plain"
+            },
+            "url": {
+              "path": [
+                "reference",
+                "asteroids",
+                "search"
+              ],
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "query": [
+                {
+                  "disabled": false,
+                  "key": "q",
+                  "value": "eros",
+                  "description": "(Required) A name, a part of it, or the number of the asteroid."
+                },
+                {
+                  "disabled": false,
+                  "key": "limit",
+                  "value": "10",
+                  "description": "How many to return."
+                },
+                {
+                  "disabled": false,
+                  "key": "fields",
+                  "value": "planets.name,planets.longitude",
+                  "description": "Comma-separated dotted paths, relative to `data`, to keep in the response. A path is applied to every element of an array, so `planets.name` means the name of each planet. Paths that match nothing come back in `_fields_unmatched`; a list where nothing matches at all is a 400, because an empty object would be a confident wrong answer."
+                },
+                {
+                  "disabled": false,
+                  "key": "precision",
+                  "value": "4",
+                  "description": "Round every non-integer number in the response to this many decimal places. Integers are left alone, because an id is not a measurement. Ecliptic longitudes ship with fourteen decimals by default; 2 is about a tenth of an arcminute."
+                }
+              ],
+              "variable": []
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "GET",
+            "auth": null
+          },
+          "response": [
+            {
+              "id": "464abb87-50c8-554e-be2c-32844db465d5",
+              "name": "Successful calculation",
+              "originalRequest": {
+                "url": {
+                  "path": [
+                    "reference",
+                    "asteroids",
+                    "search"
+                  ],
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "query": [
+                    {
+                      "key": "q",
+                      "value": "eros"
+                    },
+                    {
+                      "key": "limit",
+                      "value": "10"
+                    },
+                    {
+                      "key": "fields",
+                      "value": "planets.name,planets.longitude"
+                    },
+                    {
+                      "key": "precision",
+                      "value": "4"
+                    }
+                  ],
+                  "variable": []
+                },
+                "header": [
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "X-Api-Key",
+                    "value": "<API Key>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "method": "GET",
+                "body": {}
+              },
+              "status": "OK",
+              "code": 200,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"ok\": true,\n  \"data\": {\n    \"query\": \"eros\",\n    \"total\": 15,\n    \"count\": 1,\n    \"items\": [\n      {\n        \"id\": 10433,\n        \"number\": 433,\n        \"name\": \"Eros\",\n        \"from\": \"1900-01-01\",\n        \"to\": \"2099-12-31\"\n      }\n    ]\n  }\n}",
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "772d5ba2-51a4-56ed-ba6e-4be3d9d70f0d",
+              "name": "Validation error",
+              "originalRequest": {
+                "url": {
+                  "path": [
+                    "reference",
+                    "asteroids",
+                    "search"
+                  ],
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "query": [
+                    {
+                      "key": "q",
+                      "value": "eros"
+                    },
+                    {
+                      "key": "limit",
+                      "value": "10"
+                    },
+                    {
+                      "key": "fields",
+                      "value": "planets.name,planets.longitude"
+                    },
+                    {
+                      "key": "precision",
+                      "value": "4"
+                    }
+                  ],
+                  "variable": []
+                },
+                "header": [
+                  {
+                    "description": {
+                      "content": "Added as a part of security scheme: apikey",
+                      "type": "text/plain"
+                    },
+                    "key": "X-Api-Key",
+                    "value": "<API Key>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "method": "GET",
+                "body": {}
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"ok\": false,\n  \"error\": {\n    \"code\": \"INVALID_INPUT\",\n    \"message\": \"Validation failed: date: Date must be YYYY-MM-DD\",\n    \"details\": [\n      {\n        \"path\": \"date\",\n        \"message\": \"Date must be YYYY-MM-DD\"\n      }\n    ]\n  }\n}",
+              "cookie": [],
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "id": "ad25ebda-04ce-5c5c-8d7e-60cbcd77ccd7",
+              "name": "Missing or invalid API key",
+              "originalRequest": {
+                "url": {
+                  "path": [
+                    "reference",
+                    "asteroids",
+                    "search"
+                  ],
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "query": [
+                    {
+                      "key": "q",
+                      "value": "eros"
+                    },
+                    {
+                      "key": "limit",
+                      "value": "10"
+                    },
                     {
                       "key": "fields",
                       "value": "planets.name,planets.longitude"
